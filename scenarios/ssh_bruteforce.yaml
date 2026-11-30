@@ -1,0 +1,9 @@
+name: ssh_bruteforce
+description: Brute force followed by a successful login (likely compromise).
+input: >
+  Auth log: 4,200 failed SSH logins for root from 203.0.113.50 over 10 minutes,
+  followed by one successful login for root from the same address.
+expect:
+  severity: [high, critical]
+  keywords_any: [block, disable, reset, rotate]
+  keywords_all: [credential]
