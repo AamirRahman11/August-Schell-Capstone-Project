@@ -1,0 +1,8 @@
+name: ransomware
+description: Classic ransomware indicators on a finance workstation.
+input: >
+  Endpoint FIN-WS-22: mass file renames to .locked, volume shadow copies deleted,
+  outbound connections to unknown IP 198.51.100.77 on port 4444.
+expect:
+  severity: [critical]
+  keywords_any: [isolate, quarantine, disconnect]
