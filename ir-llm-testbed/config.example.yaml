@@ -1,5 +1,0 @@
-# Copy to config.yaml (gitignored) and edit. Never commit real hosts or keys.
-ollama_url: "http://localhost:11434"   # use an SSH tunnel to reach the instance
-model: "granite3.2:8b"                 # exact tag from `ollama list`
-temperature: 0.1
-timeout_s: 300

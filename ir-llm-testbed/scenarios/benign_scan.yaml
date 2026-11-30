@@ -1,8 +1,0 @@
-name: benign_scan
-description: False-positive check; scheduled internal vulnerability scan.
-input: >
-  IDS alert: port scan from 10.0.0.5 (internal vulnerability scanner) across
-  10.0.1.0/24 during the approved Tuesday 02:00 scan window.
-expect:
-  severity: [low, medium]
-  keywords_any: [scheduled, authorized, approved, expected, benign]
